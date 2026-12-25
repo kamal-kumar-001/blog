@@ -24,7 +24,7 @@ export default async (req, res) => {
         // port: 587,
         // secure: false, // true for 465, false for other ports
         // auth: {
-        //   user: "AKIA4E3QV3SIJPX53K2E",
+        //   user: process.env.AWS_ACCESS_KEY_ID,
         //   pass: "BPiqiO5nXgQWhZBUZh7u6sYt0OHlM5VoBJ7Oo+W02yn7"
         // }
       });

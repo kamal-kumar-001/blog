@@ -18,21 +18,21 @@ const handler = async (req, res) => {
       //   port: 587,
       //   secure: false, // true for 465, false for other ports
       //   auth: {
-      //     user: "AKIA4E3QV3SIL2RWWXAW",
+      //     user: process.env.AWS_ACCESS_KEY_ID,
       //     pass: "BLrIoXHWdzTa9WIv23biqUW3OFD6N6/bgterKqbmRng9"
       //   }
       // host: 'email-smtp.ap-south-1.amazonaws.com',
       //   port: 587,
       //   secure: false, // true for 465, false for other ports
       //   auth: {
-      //     user: "AKIA6Q6GBBB7AU3G36OS",
+      //     user: process.env.AWS_ACCESS_KEY_ID,
       //     pass: "BKJRyDdxnn6bnXuSGiPJNrjMSaagmcJ9xPPpwcoldCNV"
       //   }
       // host: 'email-smtp.ap-south-1.amazonaws.com',
       //   port: 587,
       //   secure: false, // true for 465, false for other ports
       //   auth: {
-      //     user: "AKIA4E3QV3SIN6JLEOX6",
+      //     user: process.env.AWS_ACCESS_KEY_ID,
       //     pass: "BAyDBQOIW3sxS2At3UsdpM5U72k84G7fSwVXf/tHWlQV"
       //   }
     });

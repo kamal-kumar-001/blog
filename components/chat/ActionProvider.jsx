@@ -66,7 +66,7 @@ const ActionProvider = ({ createChatBotMessage, setState, children }) => {
         headers: {
           'Content-Type': 'application/json',
           'OpenAI-Organization': 'org-X4uchG1oNNo7lafnMLetFXP9',
-          'Authorization': `Bearer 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`,
+          'Authorization': `Bearer ${process.env.OPENAI_API_KEY}`,
         },
       });
       const botResponse = response.data.choices[0].text;

@@ -11,7 +11,7 @@
 
 // const configuration = new Configuration({
 //     organization: "org-X4uchG1oNNo7lafnMLetFXP9",
-//     apiKey: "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",
+//     apiKey: process.env.OPENAI_API_KEY,
 // });
 
 // const openai = new OpenAIApi(configuration);
@@ -56,7 +56,7 @@ import { Configuration, OpenAIApi } from 'openai';
 
 const configuration = new Configuration({
     organization: 'org-X4uchG1oNNo7lafnMLetFXP9',
-    apiKey: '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',
+    apiKey: process.env.OPENAI_API_KEY,
 });
 
 const openai = new OpenAIApi(configuration);
